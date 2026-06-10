@@ -1,4 +1,4 @@
-package com.example.session13.model.dto;
+package com.example.session13.model.dto.request;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

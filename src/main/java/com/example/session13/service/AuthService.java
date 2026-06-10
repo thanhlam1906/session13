@@ -1,7 +1,7 @@
 package com.example.session13.service;
 
-import com.example.session13.model.dto.LoginRequest;
-import com.example.session13.model.dto.RegisterRequest;
+import com.example.session13.model.dto.request.LoginRequest;
+import com.example.session13.model.dto.request.RegisterRequest;
 import com.example.session13.model.entity.User;
 import com.example.session13.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
